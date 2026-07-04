@@ -1,0 +1,18 @@
+{
+  "name": "news-portal-lighthouse-audit",
+  "version": "1.0.0",
+  "description": "Develop a News Portal with Puppeteer and Lighthouse Performance Auditing",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test:performance": "node tests/performance/lighthouse-articles.test.js && node tests/performance/lighthouse-detail.test.js"
+  },
+  "dependencies": {
+    "compression": "^1.8.1",
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "lighthouse": "^12.0.0",
+    "puppeteer": "^22.10.0"
+  }
+}
